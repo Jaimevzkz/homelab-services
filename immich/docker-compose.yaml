@@ -59,6 +59,12 @@ services:
     environment:
       PUBLIC_BASE_URL: https://${PUBLIC_SHARE_DOMAIN}
       IMMICH_URL: http://immich-server:2283
+    volumes:
+      # Overrides vs upstream defaults: allowDownload=1 (follow each link's "Allow download"
+      # toggle in Immich; upstream default 0 disables downloads entirely) and
+      # gallery.singleImage=true (single-photo links open a gallery that downloads the
+      # original instead of serving a bare preview without EXIF).
+      - ./ipp-config.json:/app/config.json:ro
     read_only: true
     cap_drop:
       - ALL
