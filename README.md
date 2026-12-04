@@ -18,3 +18,6 @@ In this repository you may find the (public) files needed to set up a homelab th
     - Create a `.env` file following the `envSyncthingTemplate.txt` to insert your local values.
 - [Duplicati](https://duplicati.com/): A service for periodically creating encrypted backups both locally and to cloud providers.
     - Create a `.env` file following the `envDuplicatiTemplate.txt` to insert your local values.
+
+# Backups & disaster recovery
+The step-by-step restore procedure (and backup layout) lives in my private `homelab-docker-configs` repo, in `RESTORE.md`.
