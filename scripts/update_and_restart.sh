@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
 
-set -e  # Exit on error
-set -o pipefail
+set -euo pipefail
+
+SCRIPT_DIR="$(dirname "$(readlink -f "$0")")"
 
 # Function to print info
 info() {
@@ -9,6 +10,6 @@ info() {
 }
 
 info "Update And Restart"
-~/homelab-services/scripts/down_all_services.sh $1
-~/homelab-services/scripts/pull_images.sh $1
-~/homelab-services/scripts/launch_services.sh $1
+"$SCRIPT_DIR/down_all_services.sh" "${1:-}"
+"$SCRIPT_DIR/pull_images.sh" "${1:-}"
+"$SCRIPT_DIR/launch_services.sh" "${1:-}"

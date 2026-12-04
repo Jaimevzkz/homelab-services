@@ -69,14 +69,25 @@ services:
 #        ports:
 #            - 5055:5055
 #        restart: unless-stopped
-    jellyseerr:
-       image: fallenbagel/jellyseerr:latest
-       container_name: jellyseerr
+    seerr:
+       image: ghcr.io/seerr-team/seerr:latest
+       container_name: seerr
+       init: true
        env_file:
          - .env
        ports:
             - 5055:5055
        volumes:
-            - ${DOCKER_CONFIG_FOLDER}/jellyseerr:/app/config
+            - ${DOCKER_CONFIG_FOLDER}/seerr:/app/config
+       healthcheck:
+         test: wget --no-verbose --tries=1 --spider http://localhost:5055/api/v1/settings/public || exit 1
+         start_period: 20s
+         timeout: 3s
+         interval: 15s
+         retries: 3
+       security_opt:
+         - no-new-privileges
+       cap_drop:
+         - ALL
        restart: unless-stopped
 

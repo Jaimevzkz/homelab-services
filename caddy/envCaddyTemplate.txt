@@ -3,6 +3,6 @@ IMMICH_LOCALHOST={localIp:immich-port}
 IMMICH_SUBDOMAIN={your-subdomain-for-cloudflare}
 JELLYFIN_LOCALHOST={localIp:jellyfin-port}
 JELLYFIN_SUBDOMAIN={your-subdomain-for-cloudflare}
-JELLYSEERR_LOCALHOST={localIp:jellyseerr-port}
-JELLYSEERR_SUBDOMAIN={your-subdomain-for-cloudflare}
+SEERR_LOCALHOST={localIp:seerr-port}
+SEERR_SUBDOMAIN={your-subdomain-for-cloudflare}
 

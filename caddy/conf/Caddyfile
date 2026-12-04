@@ -16,9 +16,9 @@
   import cloudflare
 }
 
-# jellyseerr
-{env.JELLYSEERR_SUBDOMAIN} {
-  reverse_proxy {env.JELLYSEERR_LOCALHOST}
+# seerr
+{env.SEERR_SUBDOMAIN} {
+  reverse_proxy {env.SEERR_LOCALHOST}
   import cloudflare
 }
 

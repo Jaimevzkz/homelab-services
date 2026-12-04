@@ -10,8 +10,8 @@ In this repository you may find the (public) files needed to set up a homelab th
     - An example `.env` file can be downloaded using `wget -O .env https://github.com/immich-app/immich/releases/latest/download/example.env`.
 - [Jellyfin](https://jellyfin.org/): A self hosted media server, you will finally be able to watch your (legally obtained) media easily!
     - Create a `.env` file following the `envJellyfinTemplate.txt` to insert your local values.
-    - Using [qbittorrent](https://www.qbittorrent.org/), [sonarr](https://sonarr.tv/), [radarr](https://radarr.video/), [jackett](https://github.com/Jackett/Jackett) and [jellyseerr](https://github.com/fallenbagel/jellyseerr).
-    - A really useful guide on how to set plex up can be found [here](https://gist.github.com/rickklaasboer/b5c159833ff2971fccd32296d8ba2260), once everything is working, it's easy to change plex-overseerr with jellyfin-jellyseerr.
+    - Using [qbittorrent](https://www.qbittorrent.org/), [sonarr](https://sonarr.tv/), [radarr](https://radarr.video/), [jackett](https://github.com/Jackett/Jackett) and [seerr](https://github.com/seerr-team/seerr).
+    - A really useful guide on how to set plex up can be found [here](https://gist.github.com/rickklaasboer/b5c159833ff2971fccd32296d8ba2260), once everything is working, it's easy to change plex-overseerr with jellyfin-seerr.
 - [Actual](https://actualbudget.org/): A personal finance app used to track expenses using the envelope method.
     - Create a `.env` file following the `envActualTemplate.txt` to insert your local values.
 - [Syncthing](https://syncthing.net/): A continuous file synchronization program.
